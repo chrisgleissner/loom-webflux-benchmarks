@@ -4,9 +4,9 @@
 
 | **Name**                | **Value** |
 |-------------------------|-----------|
-| **Start (UTC)** | 2026-11-23 12:37:06 |
-| **End (UTC)** | 2026-11-23 12:55:46 |
-| **Duration (hh:mm:ss)** | 00:18:40 |
+| **Start (UTC)** | 2026-11-30 11:08:10 |
+| **End (UTC)** | 2026-11-30 11:27:54 |
+| **Duration (hh:mm:ss)** | 00:19:44 |
 
 ## System Specs
 
@@ -16,11 +16,11 @@
 | **Spring Boot** | 4.1.3 |
 | **Python** | 3.12.3 |
 | **OS** | Ubuntu 24.04.5 LTS |
-| **Kernel** | 7.0.0-1014-aws |
-| **CPU** | Intel(R) Xeon(R) 6975P-C |
+| **Kernel** | 7.0.0-1020-azure |
+| **CPU** | AMD EPYC 7763 64-Core Processor |
 | **CPU Cores** | 4 |
 | **RAM** | 15Gi total, 12Gi available |
-| **Disk** | 156G total, 97G available |
+| **Disk** | 158G total, 95G available |
 
 ## Scenarios
 
