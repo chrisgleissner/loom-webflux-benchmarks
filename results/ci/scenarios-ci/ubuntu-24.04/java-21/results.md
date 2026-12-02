@@ -4,23 +4,23 @@
 
 | **Name**                | **Value** |
 |-------------------------|-----------|
-| **Start (UTC)** | 2026-10-02 02:21:47 |
-| **End (UTC)** | 2026-10-02 04:00:24 |
-| **Duration (hh:mm:ss)** | 01:38:37 |
+| **Start (UTC)** | 2026-12-02 02:20:34 |
+| **End (UTC)** | 2026-12-02 03:59:07 |
+| **Duration (hh:mm:ss)** | 01:38:33 |
 
 ## System Specs
 
 | **Name**                | **Value** |
 |-------------------------|-----------|
-| **Java** | OpenJDK 64-Bit Server VM Corretto-21.0.12.12.1 (build 21.0.12.1+12-LTS, mixed mode, sharing) |
-| **Spring Boot** | 4.1.1 |
+| **Java** | OpenJDK 64-Bit Server VM Corretto-21.0.13.1.2 (build 21.0.13.1+2-LTS, mixed mode, sharing) |
+| **Spring Boot** | 4.1.3 |
 | **Python** | 3.12.3 |
 | **OS** | Ubuntu 24.04.5 LTS |
-| **Kernel** | 6.17.0-1022-azure |
-| **CPU** | INTEL(R) XEON(R) PLATINUM 8573C |
+| **Kernel** | 7.0.0-1020-azure |
+| **CPU** | AMD EPYC 9V74 80-Core Processor |
 | **CPU Cores** | 4 |
 | **RAM** | 15Gi total, 12Gi available |
-| **Disk** | 158G total, 96G available |
+| **Disk** | 158G total, 95G available |
 
 ## Scenarios
 
