@@ -4,19 +4,19 @@
 
 | **Name**                | **Value** |
 |-------------------------|-----------|
-| **Start (UTC)** | 2026-11-08 23:34:26 |
-| **End (UTC)** | 2026-11-08 23:54:24 |
-| **Duration (hh:mm:ss)** | 00:19:58 |
+| **Start (UTC)** | 2026-12-12 16:40:58 |
+| **End (UTC)** | 2026-12-12 17:01:05 |
+| **Duration (hh:mm:ss)** | 00:20:07 |
 
 ## System Specs
 
 | **Name**                | **Value** |
 |-------------------------|-----------|
-| **Java** | OpenJDK 64-Bit Server VM Corretto-21.0.13.0.11 (build 21.0.13+11-LTS, mixed mode, sharing) |
-| **Spring Boot** | 4.1.2 |
+| **Java** | OpenJDK 64-Bit Server VM Corretto-21.0.13.1.2 (build 21.0.13.1+2-LTS, mixed mode, sharing) |
+| **Spring Boot** | 4.1.3 |
 | **Python** | 3.10.12 |
 | **OS** | Ubuntu 22.04.5 LTS |
-| **Kernel** | 6.8.0-1070-azure |
+| **Kernel** | 6.8.0-1073-azure |
 | **CPU** | AMD EPYC 7763 64-Core Processor |
 | **CPU Cores** | 4 |
 | **RAM** | 15Gi total, 12Gi available |
